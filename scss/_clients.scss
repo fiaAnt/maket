@@ -1,0 +1,28 @@
+@import "_vars";
+
+.clients {
+    display: flex;
+  flex-direction: column; 
+  align-items: center;
+  text-align: center;
+  margin-top: 30px;
+   font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS",
+      sans-serif;
+  & h2 {
+    color: $text-color;
+    margin-bottom: 10px;
+    font-size: 24px;
+  }
+  & p {
+    color: $small-text-color;
+    margin-bottom: 12px;
+  }
+}
+.clients__logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+   width: 100%;
+   gap: 100px;
+   margin-bottom: 30px;
+}
